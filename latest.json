@@ -1,7 +1,7 @@
 {
-  "version": "0.0.1",
-  "page": "https://github.com/canbmaj7/BeatX/releases/tag/v0.0.1",
-  "macPkg": "https://github.com/canbmaj7/BeatX/releases/download/v0.0.1/BeatX-macos.pkg",
-  "winExe": "https://github.com/canbmaj7/BeatX/releases/download/v0.0.1/BeatX-windows.exe",
-  "linuxZip": "https://github.com/canbmaj7/BeatX/releases/download/v0.0.1/BeatX-linux.zip"
+  "version": "0.0.2",
+  "page": "https://github.com/canbmaj7/BeatX/releases/tag/v0.0.2",
+  "macPkg": "https://github.com/canbmaj7/BeatX/releases/download/v0.0.2/BeatX-macos.pkg",
+  "winExe": "https://github.com/canbmaj7/BeatX/releases/download/v0.0.2/BeatX-windows.exe",
+  "linuxZip": "https://github.com/canbmaj7/BeatX/releases/download/v0.0.2/BeatX-linux.zip"
 }
