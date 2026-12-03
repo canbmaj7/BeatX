@@ -22,7 +22,7 @@ DAW çalınca BeatX onun temposuna uyar. **MIDI'yi sürükle** ile 4 ölçülük
 
 ## İndir
 
-**[Releases](../../releases)** sayfasındaki en yeni sürüm.
+**[Releases](../../releases)** sayfasındaki en yeni sürüm (şimdilik deneme sürümü).
 
 | Sistem | Dosya |
 |---|---|
